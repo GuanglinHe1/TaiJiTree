@@ -1,0 +1,56 @@
+dataset	setting	analysis	metric	estimate	ci_low	ci_high	p_value	n
+wol	Primary	Sister clade contrasts	Number of tips analysed	7193				7193
+wol	Primary	Sister clade contrasts	Number of nonoverlapping contrasts	36				36
+wol	Primary	Sister clade contrasts	Proportion with lower GC in smaller genome	0.666666666666667	0.490297453348109	0.814438190174079	0.0652453352231534	36
+wol	Primary	Sister clade contrasts	Pearson r of genome size and GC shifts	0.63763984742058	0.42815159572883	0.789170296107622	2.87975977129183e-05	36
+wol	Primary	Sister clade contrasts	Median GC shift (percentage points)	5.72783333333209	0.338198344866765	9.45885275519383	0.00127711845561862	36
+wol	Primary	Clade pairs	Pearson r over all eligible clade pairs	0.481233756142709				327
+wol	Primary	Clade pairs	Number of eligible clade pairs	327				327
+wol	Primary	Phylogenetic null	Null proportion concordant (mean)	0.500477777777778	0.333333333333333	0.666666666666667	0.0337932413517297	5000
+wol	Primary	Phylogenetic null	Null Pearson r of events (mean)	0.00237812738288298	-0.31458929057877	0.32958031774963	0.0001999600079984	5000
+wol	Primary	Phylogenetic null	Null median GC shift (mean)	0.00868409736246015	-2.12423903414519	2.16493264581412	0.0001999600079984	5000
+wol	Primary	Phylogenetic null	Null Pearson r of all clade pairs (mean)	0.000108289991682422	-0.140802165051672	0.139676801503368	0.0001999600079984	5000
+wol	No quality filter	Sister clade contrasts	Number of tips analysed	9906				9906
+wol	No quality filter	Sister clade contrasts	Number of nonoverlapping contrasts	39				39
+wol	No quality filter	Sister clade contrasts	Proportion with lower GC in smaller genome	0.666666666666667	0.49782773530109	0.809119020953654	0.0532519140979278	39
+wol	No quality filter	Sister clade contrasts	Pearson r of genome size and GC shifts	0.650672485212331	0.384606331501838	0.802420174542518	7.31133122214949e-06	39
+wol	No quality filter	Sister clade contrasts	Median GC shift (percentage points)	3.3377398989897	0.0960047846885885	6.83960526315796	0.00117936985770939	39
+wol	No quality filter	Clade pairs	Pearson r over all eligible clade pairs	0.422696225549718				455
+wol	No quality filter	Clade pairs	Number of eligible clade pairs	455				455
+wol	Minimum 5 species	Sister clade contrasts	Number of tips analysed	7193				7193
+wol	Minimum 5 species	Sister clade contrasts	Number of nonoverlapping contrasts	54				54
+wol	Minimum 5 species	Sister clade contrasts	Proportion with lower GC in smaller genome	0.722222222222222	0.583564988163154	0.835445293723287	0.00149625888539352	54
+wol	Minimum 5 species	Sister clade contrasts	Pearson r of genome size and GC shifts	0.489407449435274	0.269345891874626	0.66479099700652	0.000172907273968262	54
+wol	Minimum 5 species	Sister clade contrasts	Median GC shift (percentage points)	5.72783333333209	2.53100000000197	8.24341666666688	1.66903537250906e-05	54
+wol	Minimum 5 species	Clade pairs	Pearson r over all eligible clade pairs	0.409934975170552				709
+wol	Minimum 5 species	Clade pairs	Number of eligible clade pairs	709				709
+wol	Shift 0.10	Sister clade contrasts	Number of tips analysed	7193				7193
+wol	Shift 0.10	Sister clade contrasts	Number of nonoverlapping contrasts	48				48
+wol	Shift 0.10	Sister clade contrasts	Proportion with lower GC in smaller genome	0.645833333333333	0.49456825543663	0.778394067088166	0.0594633752537703	48
+wol	Shift 0.10	Sister clade contrasts	Pearson r of genome size and GC shifts	0.638723802314281	0.427418990137819	0.773666998518718	1.03402582541306e-06	48
+wol	Shift 0.10	Sister clade contrasts	Median GC shift (percentage points)	2.91476190476408	0.198471710525975	6.24730987394733	0.00101052534779456	48
+wol	Shift 0.10	Clade pairs	Pearson r over all eligible clade pairs	0.481233756142709				327
+wol	Shift 0.10	Clade pairs	Number of eligible clade pairs	327				327
+wol	Shift 0.20	Sister clade contrasts	Number of tips analysed	7193				7193
+wol	Shift 0.20	Sister clade contrasts	Number of nonoverlapping contrasts	25				25
+wol	Shift 0.20	Sister clade contrasts	Proportion with lower GC in smaller genome	0.76	0.548711982183314	0.906435560668257	0.014633297920227	25
+wol	Shift 0.20	Sister clade contrasts	Pearson r of genome size and GC shifts	0.530117403881683	0.210848475544972	0.726605167737706	0.00641548484535531	25
+wol	Shift 0.20	Sister clade contrasts	Median GC shift (percentage points)	9.45885275519383	5.20699999999778	13.3429019261004	0.000120222568511963	25
+wol	Shift 0.20	Clade pairs	Pearson r over all eligible clade pairs	0.481233756142709				327
+wol	Shift 0.20	Clade pairs	Number of eligible clade pairs	327				327
+wol	Completeness corrected size	Sister clade contrasts	Number of tips analysed	7193				7193
+wol	Completeness corrected size	Sister clade contrasts	Number of nonoverlapping contrasts	37				37
+wol	Completeness corrected size	Sister clade contrasts	Proportion with lower GC in smaller genome	0.648648648648649	0.474611255626026	0.797900184715997	0.0988717495929453	37
+wol	Completeness corrected size	Sister clade contrasts	Pearson r of genome size and GC shifts	0.640981477852448	0.431471783057345	0.780878877740275	1.92001473290059e-05	37
+wol	Completeness corrected size	Sister clade contrasts	Median GC shift (percentage points)	5.59433333333242	-0.169631578947261	9.45885275519383	0.00151710773934611	37
+wol	Completeness corrected size	Clade pairs	Pearson r over all eligible clade pairs	0.483268199516292				327
+wol	Completeness corrected size	Clade pairs	Number of eligible clade pairs	327				327
+wol	Exclude zero length stems	Sister clade contrasts	Number of tips analysed	7193				7193
+wol	Exclude zero length stems	Sister clade contrasts	Number of nonoverlapping contrasts	35				35
+wol	Exclude zero length stems	Sister clade contrasts	Proportion with lower GC in smaller genome	0.685714285714286	0.507119999684825	0.831482849252998	0.0409595915116371	35
+wol	Exclude zero length stems	Sister clade contrasts	Pearson r of genome size and GC shifts	0.67924781810767	0.521667209444441	0.80589520215379	7.24542240606662e-06	35
+wol	Exclude zero length stems	Sister clade contrasts	Median GC shift (percentage points)	5.86133333333176	0.566574999999212	9.74437245590236	0.000412150577176363	35
+wol	Exclude zero length stems	Clade pairs	Pearson r over all eligible clade pairs	0.520464105848954				308
+wol	Exclude zero length stems	Clade pairs	Number of eligible clade pairs	308				308
+wol	Exclude genomes shared with GTDB	Sister clade contrasts	Number of tips analysed	264				264
+wol	Exclude genomes shared with GTDB	Sister clade contrasts	Number of nonoverlapping contrasts	2				2

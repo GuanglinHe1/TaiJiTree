@@ -1,0 +1,7 @@
+item	count	proportion
+Web of Life bacterial genomes	9906	1
+Genomes also present in GTDB release 232	8986	0.907126993741167
+Genomes that are GTDB species representatives	5196	0.524530587522714
+Genomes whose GTDB species representative is in the 189,801 species tree	8986	0.907126993741167
+Genomes whose GTDB species representative is in the 120,230 high quality tree	8287	0.836563698768423
+Genomes with no GTDB species representative in the high quality tree	1619	0.163436301231577

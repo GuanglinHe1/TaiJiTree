@@ -1,0 +1,502 @@
+{
+ "C001": [
+  "rectangular",
+  6,
+  "root, tile2, heat, rel, line, box"
+ ],
+ "C002": [
+  "circular",
+  11,
+  "branch, hilight, cladelab, root, tile1, tile2, heat, point, line, box, violin"
+ ],
+ "C003": [
+  "fan",
+  12,
+  "branch, cladelab, root, range, nodepts, tippts, tile1, tile2, heat, abs, line, box"
+ ],
+ "C004": [
+  "rectangular",
+  6,
+  "cladelab, range, tile1, heat, rel, line"
+ ],
+ "C005": [
+  "circular",
+  12,
+  "branch, cladelab, root, range, nodepts, tile1, heat, abs, rel, point, box, violin"
+ ],
+ "C006": [
+  "fan",
+  6,
+  "hilight, tile1, tile2, heat, point, box"
+ ],
+ "C007": [
+  "rectangular",
+  11,
+  "branch, range, pie, tippts, tile1, tile2, rel, point, line, box, violin"
+ ],
+ "C008": [
+  "circular",
+  8,
+  "branch, hilight, range, tippts, tile2, abs, rel, line"
+ ],
+ "C009": [
+  "fan",
+  12,
+  "hilight, cladelab, root, range, tile1, tile2, heat, abs, rel, line, box, violin"
+ ],
+ "C010": [
+  "rectangular",
+  12,
+  "branch, hilight, cladelab, root, range, tippts, tile1, tile2, abs, rel, point, box"
+ ],
+ "C011": [
+  "circular",
+  9,
+  "branch, range, tippts, tile1, tile2, point, line, box, violin"
+ ],
+ "C012": [
+  "fan",
+  10,
+  "hilight, cladelab, root, range, tile1, tile2, rel, point, box, violin"
+ ],
+ "C013": [
+  "rectangular",
+  12,
+  "branch, hilight, cladelab, root, nodepts, pie, tippts, tile1, tile2, point, line, violin"
+ ],
+ "C014": [
+  "circular",
+  5,
+  "hilight, tile2, heat, box, violin"
+ ],
+ "C015": [
+  "fan",
+  8,
+  "branch, hilight, cladelab, range, nodepts, tile1, tile2, heat"
+ ],
+ "C016": [
+  "rectangular",
+  5,
+  "cladelab, heat, abs, line, box"
+ ],
+ "C017": [
+  "circular",
+  8,
+  "hilight, cladelab, range, tile2, heat, rel, box, violin"
+ ],
+ "C018": [
+  "fan",
+  11,
+  "hilight, cladelab, range, nodepts, tippts, tile1, tile2, heat, rel, point, box"
+ ],
+ "C019": [
+  "rectangular",
+  8,
+  "branch, hilight, nodepts, pie, heat, rel, line, box"
+ ],
+ "C020": [
+  "circular",
+  5,
+  "branch, nodepts, tile1, tile2, abs"
+ ],
+ "C021": [
+  "fan",
+  9,
+  "hilight, cladelab, nodepts, tile1, tile2, heat, abs, point, box"
+ ],
+ "C022": [
+  "rectangular",
+  8,
+  "hilight, root, tippts, tile1, tile2, heat, point, box"
+ ],
+ "C023": [
+  "circular",
+  11,
+  "branch, hilight, cladelab, root, nodepts, tippts, tile1, tile2, abs, rel, line"
+ ],
+ "C024": [
+  "fan",
+  8,
+  "branch, cladelab, root, tile2, abs, rel, line, violin"
+ ],
+ "C025": [
+  "rectangular",
+  7,
+  "range, nodepts, pie, tile1, rel, line, violin"
+ ],
+ "C026": [
+  "circular",
+  6,
+  "cladelab, range, nodepts, point, line, box"
+ ],
+ "C027": [
+  "fan",
+  12,
+  "branch, cladelab, root, range, nodepts, tippts, tile1, abs, rel, point, line, violin"
+ ],
+ "C028": [
+  "rectangular",
+  9,
+  "branch, hilight, root, nodepts, pie, tippts, heat, box, violin"
+ ],
+ "C029": [
+  "circular",
+  7,
+  "branch, cladelab, nodepts, tile2, heat, line, box"
+ ],
+ "C030": [
+  "fan",
+  8,
+  "root, range, tile2, heat, rel, point, box, violin"
+ ],
+ "C031": [
+  "rectangular",
+  9,
+  "branch, hilight, cladelab, root, range, pie, rel, line, violin"
+ ],
+ "C032": [
+  "circular",
+  10,
+  "hilight, cladelab, range, nodepts, tile2, heat, abs, point, box, violin"
+ ],
+ "C033": [
+  "fan",
+  7,
+  "branch, hilight, range, tippts, tile2, rel, box"
+ ],
+ "C034": [
+  "rectangular",
+  6,
+  "root, nodepts, tippts, tile2, abs, rel"
+ ],
+ "C035": [
+  "circular",
+  5,
+  "root, nodepts, heat, point, line"
+ ],
+ "C036": [
+  "fan",
+  12,
+  "branch, hilight, cladelab, range, nodepts, tippts, tile2, heat, abs, point, line, box"
+ ],
+ "C037": [
+  "rectangular",
+  11,
+  "branch, hilight, range, nodepts, pie, tile2, abs, rel, point, line, box"
+ ],
+ "C038": [
+  "circular",
+  5,
+  "branch, root, tile2, abs, rel"
+ ],
+ "C039": [
+  "fan",
+  6,
+  "branch, hilight, cladelab, nodepts, heat, line"
+ ],
+ "C040": [
+  "rectangular",
+  10,
+  "branch, cladelab, root, nodepts, pie, tile2, heat, point, line, violin"
+ ],
+ "C041": [
+  "circular",
+  11,
+  "branch, hilight, cladelab, tippts, tile1, tile2, heat, rel, point, line, box"
+ ],
+ "C042": [
+  "fan",
+  8,
+  "branch, range, nodepts, tippts, tile1, tile2, line, violin"
+ ],
+ "C043": [
+  "rectangular",
+  7,
+  "branch, cladelab, range, nodepts, tile1, heat, line"
+ ],
+ "C044": [
+  "circular",
+  10,
+  "branch, root, nodepts, tile1, abs, rel, point, line, box, violin"
+ ],
+ "C045": [
+  "fan",
+  7,
+  "root, range, nodepts, tile2, rel, point, violin"
+ ],
+ "C046": [
+  "rectangular",
+  10,
+  "root, range, nodepts, pie, tippts, tile1, heat, abs, point, box"
+ ],
+ "C047": [
+  "circular",
+  7,
+  "branch, cladelab, nodepts, tippts, tile1, tile2, line"
+ ],
+ "C048": [
+  "fan",
+  5,
+  "hilight, range, nodepts, tile2, violin"
+ ],
+ "C049": [
+  "rectangular",
+  9,
+  "branch, root, range, tile1, tile2, point, line, box, violin"
+ ],
+ "C050": [
+  "circular",
+  11,
+  "branch, hilight, cladelab, tile1, tile2, abs, rel, point, line, box, violin"
+ ],
+ "C051": [
+  "fan",
+  11,
+  "branch, cladelab, root, range, tile1, tile2, heat, abs, point, line, box"
+ ],
+ "C052": [
+  "rectangular",
+  9,
+  "branch, root, range, pie, tippts, tile2, heat, abs, violin"
+ ],
+ "C053": [
+  "circular",
+  11,
+  "branch, cladelab, range, tile1, tile2, abs, rel, point, line, box, violin"
+ ],
+ "C054": [
+  "fan",
+  7,
+  "branch, hilight, nodepts, tile2, abs, rel, box"
+ ],
+ "C055": [
+  "rectangular",
+  10,
+  "cladelab, root, range, tile1, tile2, heat, abs, point, box, violin"
+ ],
+ "C056": [
+  "circular",
+  6,
+  "hilight, tippts, tile1, abs, rel, line"
+ ],
+ "C057": [
+  "fan",
+  9,
+  "hilight, root, nodepts, tile1, tile2, heat, abs, rel, line"
+ ],
+ "C058": [
+  "rectangular",
+  10,
+  "hilight, root, range, tippts, tile2, abs, rel, point, line, violin"
+ ],
+ "C059": [
+  "circular",
+  7,
+  "nodepts, tippts, tile1, tile2, abs, rel, line"
+ ],
+ "C060": [
+  "fan",
+  11,
+  "cladelab, root, range, nodepts, tippts, tile1, heat, abs, rel, point, line"
+ ],
+ "C061": [
+  "rectangular",
+  11,
+  "cladelab, range, nodepts, pie, tippts, tile2, heat, abs, rel, box, violin"
+ ],
+ "C062": [
+  "circular",
+  6,
+  "cladelab, range, tile1, abs, line, box"
+ ],
+ "C063": [
+  "fan",
+  9,
+  "hilight, cladelab, range, nodepts, tippts, tile1, tile2, abs, violin"
+ ],
+ "C064": [
+  "rectangular",
+  11,
+  "branch, hilight, root, nodepts, pie, tippts, tile1, tile2, heat, line, box"
+ ],
+ "C065": [
+  "circular",
+  10,
+  "branch, hilight, cladelab, range, tippts, tile2, heat, abs, rel, box"
+ ],
+ "C066": [
+  "fan",
+  10,
+  "branch, nodepts, tippts, tile1, tile2, rel, point, line, box, violin"
+ ],
+ "C067": [
+  "rectangular",
+  8,
+  "branch, root, nodepts, tippts, tile1, rel, box, violin"
+ ],
+ "C068": [
+  "circular",
+  9,
+  "branch, hilight, cladelab, root, tile2, rel, line, box, violin"
+ ],
+ "C069": [
+  "fan",
+  10,
+  "hilight, cladelab, root, range, nodepts, tippts, tile1, heat, abs, violin"
+ ],
+ "C070": [
+  "rectangular",
+  7,
+  "branch, cladelab, root, range, pie, tile1, box"
+ ],
+ "C071": [
+  "circular",
+  8,
+  "nodepts, tile1, abs, rel, point, line, box, violin"
+ ],
+ "C072": [
+  "fan",
+  9,
+  "branch, cladelab, range, nodepts, tile1, abs, rel, box, violin"
+ ],
+ "C073": [
+  "rectangular",
+  12,
+  "hilight, cladelab, root, range, nodepts, pie, tippts, tile1, abs, rel, point, box"
+ ],
+ "C074": [
+  "circular",
+  5,
+  "hilight, rel, point, line, violin"
+ ],
+ "C075": [
+  "fan",
+  9,
+  "hilight, nodepts, tile1, tile2, heat, abs, point, box, violin"
+ ],
+ "C076": [
+  "rectangular",
+  10,
+  "hilight, cladelab, range, nodepts, pie, tile1, tile2, abs, rel, point"
+ ],
+ "C077": [
+  "circular",
+  6,
+  "branch, root, tippts, tile1, point, violin"
+ ],
+ "C078": [
+  "fan",
+  7,
+  "cladelab, range, tippts, tile1, rel, point, line"
+ ],
+ "C079": [
+  "rectangular",
+  10,
+  "cladelab, root, tile1, tile2, abs, rel, point, line, box, violin"
+ ],
+ "C080": [
+  "circular",
+  7,
+  "branch, range, heat, abs, point, line, box"
+ ],
+ "C081": [
+  "fan",
+  5,
+  "cladelab, range, tile2, point, box"
+ ],
+ "C082": [
+  "rectangular",
+  9,
+  "branch, cladelab, range, tippts, tile2, abs, rel, point, violin"
+ ],
+ "C083": [
+  "circular",
+  11,
+  "branch, hilight, root, range, nodepts, tile2, heat, abs, line, box, violin"
+ ],
+ "C084": [
+  "fan",
+  11,
+  "branch, cladelab, range, nodepts, tippts, tile1, tile2, heat, abs, rel, box"
+ ],
+ "C085": [
+  "rectangular",
+  10,
+  "branch, hilight, cladelab, root, pie, tile1, heat, abs, rel, violin"
+ ],
+ "C086": [
+  "circular",
+  8,
+  "cladelab, root, nodepts, tile1, abs, line, box, violin"
+ ],
+ "C087": [
+  "fan",
+  11,
+  "branch, hilight, root, range, nodepts, tile1, tile2, rel, line, box, violin"
+ ],
+ "C088": [
+  "rectangular",
+  8,
+  "hilight, cladelab, root, nodepts, tile2, heat, abs, box"
+ ],
+ "C089": [
+  "circular",
+  7,
+  "branch, root, tippts, tile2, abs, line, violin"
+ ],
+ "C090": [
+  "fan",
+  7,
+  "branch, range, nodepts, tippts, tile1, tile2, rel"
+ ],
+ "C091": [
+  "rectangular",
+  12,
+  "hilight, cladelab, root, range, nodepts, tippts, tile1, tile2, abs, point, line, violin"
+ ],
+ "C092": [
+  "circular",
+  5,
+  "hilight, range, abs, point, violin"
+ ],
+ "C093": [
+  "fan",
+  12,
+  "branch, hilight, range, nodepts, tippts, tile1, tile2, abs, rel, point, line, box"
+ ],
+ "C094": [
+  "rectangular",
+  5,
+  "hilight, cladelab, pie, tile2, line"
+ ],
+ "C095": [
+  "circular",
+  12,
+  "branch, hilight, cladelab, range, nodepts, tippts, tile2, heat, point, line, box, violin"
+ ],
+ "C096": [
+  "fan",
+  9,
+  "branch, hilight, cladelab, nodepts, tile2, heat, rel, point, violin"
+ ],
+ "C097": [
+  "rectangular",
+  9,
+  "root, nodepts, pie, tippts, heat, abs, point, box, violin"
+ ],
+ "C098": [
+  "circular",
+  10,
+  "branch, hilight, cladelab, root, range, tile1, heat, point, line, violin"
+ ],
+ "C099": [
+  "fan",
+  12,
+  "branch, hilight, cladelab, root, tippts, tile1, tile2, heat, rel, point, box, violin"
+ ],
+ "C100": [
+  "rectangular",
+  8,
+  "branch, range, pie, tile2, heat, abs, rel, violin"
+ ]
+}

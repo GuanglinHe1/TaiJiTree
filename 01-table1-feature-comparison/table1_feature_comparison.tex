@@ -1,0 +1,54 @@
+\documentclass[border=3pt,varwidth=183mm]{standalone}
+\usepackage{fontspec}
+\setmainfont{Arial}\setsansfont{Arial}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{booktabs,array,colortbl,xcolor,makecell,pifont,multirow,diagbox}
+\definecolor{tjtblue}{HTML}{DCEBF7}\definecolor{tjtdark}{HTML}{1F5FA8}
+\definecolor{gry}{HTML}{6B6B6B}\definecolor{lgry}{HTML}{8C8C8C}
+\newcommand{\yes}{{\fontsize{10pt}{8pt}\selectfont\textcolor{tjtdark}{\ding{52}}}}
+\newcommand{\no}{{\fontsize{10pt}{8pt}\selectfont\textcolor{lgry}{\ding{56}}}}
+\newcommand{\hd}[2]{\parbox[c][20pt][c]{#1}{\centering\bfseries\fontsize{5.6pt}{6.5pt}\selectfont #2}}
+\newcommand{\catlabel}[1]{{\scriptsize\textcolor{tjtdark}{#1}}}
+\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{3pt}
+\begin{document}\fontsize{7pt}{8.5pt}\selectfont
+\noindent\begin{tabular}{@{}p{46mm}>{\columncolor{tjtblue}\centering\arraybackslash}p{13mm}>{\columncolor{tjtblue}\centering\arraybackslash}p{17mm}>{\centering\arraybackslash}p{11mm}>{\centering\arraybackslash}p{13mm}>{\centering\arraybackslash}p{15mm}>{\centering\arraybackslash}p{22mm}>{\centering\arraybackslash}p{11mm}>{\centering\arraybackslash}p{12mm}@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{\textcolor{tjtdark}{TaiJiTree}}} & \multicolumn{3}{c}{\textbf{\textcolor{gry}{Interactive visualization tools}}} & \multicolumn{3}{c}{\textbf{\textcolor{gry}{Code-based visualization tools}}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+\diagbox[width=46mm,height=20pt,innerleftsep=1pt,innerrightsep=1pt]{\textbf{Feature}}{\textbf{Software}} & \multicolumn{1}{>{\columncolor{tjtblue}}c}{\hd{13mm}{TaiJiTree R}} & \multicolumn{1}{>{\columncolor{tjtblue}}c}{\hd{17mm}{TaiJiTree studio}} & \multicolumn{1}{c}{\hd{11mm}{iTOL}} & \multicolumn{1}{c}{\hd{13mm}{Taxonium}} & \multicolumn{1}{c}{\hd{15mm}{Phylocanvas.gl}} & \multicolumn{1}{c}{\hd{22mm}{ggtree + ggtreeExtra}} & \multicolumn{1}{c}{\hd{11mm}{ape}} & \multicolumn{1}{c}{\hd{12mm}{phytools}}\\
+\midrule
+\multicolumn{9}{@{}l}{\catlabel{Visualization and interaction}}\\[1pt]
+Interactive graphical interface & \no & \yes & \yes & \yes & \yes & \no & \no & \no\\
+% Chinese/English interface switching & \no & \yes & \no & \no & \no & \no & \no & \no\\
+Versatile phylogenetic tree layouts (≥ 12) & \yes & \no & \no & \no & \no & \yes & \no & \no\\
+\midrule
+\multicolumn{9}{@{}l}{\catlabel{Tree manipulation}}\\[1pt]
+Rerooting & \yes & \yes & \yes & \no & \yes & \yes & \yes & \yes\\
+Rotation & \yes & \yes & \yes & \no & \yes & \yes & \yes & \yes\\
+Tip and clade pruning & \yes & \yes & \yes & \no & \no & \yes & \yes & \yes\\
+Subtree extraction & \yes & \yes & \yes & \no & \yes & \yes & \yes & \yes\\
+Clade collapsing & \yes & \yes & \yes & \no & \yes & \yes & \no & \yes\\
+\midrule
+\multicolumn{9}{@{}l}{\catlabel{Annotation}}\\[1pt]
+Node pie charts & \yes & \yes & \yes & \no & \no & \yes & \yes & \yes\\
+Extra heatmap (ring) & \yes & \yes & \yes & \no & \yes & \yes & \no & \yes\\
+Extra line chart & \yes & \yes & \yes & \no & \yes & \yes & \no & \yes\\
+Extra bar chart & \yes & \yes & \yes & \no & \no & \yes & \no & \yes\\
+Extra box plot & \yes & \yes & \yes & \no & \no & \yes & \no & \yes\\
+Extra violin plot & \yes & \yes & \no & \no & \no & \yes & \no & \no\\
+Extra links within a tree & \yes & \yes & \yes & \no & \no & \yes & \no & \no\\
+\midrule
+\multicolumn{9}{@{}l}{\catlabel{Programming and reproducibility}}\\[1pt]
+Executable R code generated from GUI & \no & \yes & \no & \no & \no & \no & \no & \no\\
+Bidirectional R–GUI interoperability & \yes & \yes & \no & \no & \no & \no & \no & \no\\
+\midrule
+\multicolumn{9}{@{}l}{\catlabel{Scalability and output}}\\[1pt]
+Fast rendering of large trees (million-tip) & \yes & \yes & \no & \yes & \yes & \no & \no & \no\\
+Local (offline) execution & \yes & \yes & \no & \yes & \yes & \yes & \yes & \yes\\
+Vector graphics export (SVG/PDF) & \yes & \yes & \yes & \yes & \yes & \yes & \yes & \yes\\
+\multicolumn{9}{@{}l}{\catlabel{Multi-panel layout}}\\[1pt]
+Tree and tree & \yes & \yes & \yes & \no & \no & \yes & \yes & \yes\\
+Tree and map & \yes & \yes & \no & \no & \no & \no & \no & \yes\\
+\bottomrule
+\end{tabular}\\[3pt]
+{\scriptsize \textcolor{tjtdark}{\ding{52}}\ supported; \ding{56}\ not supported.}
+\end{document}

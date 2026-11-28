@@ -1,0 +1,19 @@
+# Intermediate and log directories rebuilt by the pipelines
+temp/
+log/
+logs/
+# R and Python artefacts
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+__pycache__/
+*.pyc
+# LaTeX build artefacts
+*.aux
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.out
+# Task specification, not part of the published repository
+AGENTS.md

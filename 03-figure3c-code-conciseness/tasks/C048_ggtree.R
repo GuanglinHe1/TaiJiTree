@@ -1,0 +1,12 @@
+p <- ggtree(tree_b_td, layout = "fan", open.angle = 10) %<+% tips_b +
+  geom_hilight(node = lin_b$node, fill = "grey50", alpha = 0.15) +
+  geom_range("height_0.95_HPD", color = "grey15", size = 1, alpha = 0.7) +
+  geom_nodepoint(aes(color = `Node value`), size = 0.8) +
+  scale_color_viridis_c() +
+  geom_fruit(geom = geom_col, mapping = aes(y = label, x = 1, fill = `Cat 2`), orientation = "y", pwidth = 0.04) +
+  scale_fill_manual(values = pal_c2) +
+  new_scale_fill() +
+  new_scale_color() +
+  geom_fruit(data = violin_b, geom = geom_violin, mapping = aes(y = sample_id, x = violin_value, fill = `Violin value`, color = `Violin value`), linewidth = 0.1, offset = 0.02, pwidth = 0.1) +
+  scale_fill_viridis_c() +
+  scale_color_viridis_c()
