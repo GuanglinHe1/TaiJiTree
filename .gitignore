@@ -15,5 +15,4 @@ __pycache__/
 *.fdb_latexmk
 *.fls
 *.out
-# Task specification, not part of the published repository
-AGENTS.md
+
