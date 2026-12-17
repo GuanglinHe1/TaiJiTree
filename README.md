@@ -8,7 +8,7 @@ Input data, plotting code and final figures for the manuscript *TaiJiTree integr
 interactive visualization and reproducible programming for large-scale phylogenetic analysis*.
 
 The TaiJiTree R package and TaiJiTree Studio are developed in a separate repository,
-<https://github.com/GuanglinHe1/TaiJiTree>; the web version of the Studio is at
+<[https://github.com/GuanglinHe1/TaiJiTree](https://github.com/GuanglinHe1/TaiJiTree-Studio-R)>; the web version of the Studio is at
 <https://www.taijitree.top/>.
 
 ## Structure
